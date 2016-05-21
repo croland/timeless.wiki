@@ -29,33 +29,32 @@ Graph
 
 Notes
 ---------
-timeless 
+* Each node in the graph is a process
+* Each node in the graph knows it's relationships
+* An event store is the source of truth
+* When an event happens, it's thrown into the store and then brought into the nodes
+
+A timeless graph can be initialized with a store
+Be able to query through events and graph
+* e.g. Who has a decreasing number of friends with cats over the last month? 
+* e.g. What is the number of left foot socks without a right sock Joe has for each day over the last year? 
+
+event store is persisted as a log [2]
 
 
-Notes
-	Each node in the graph is a process
-	Each node in the graph knows it's relationships
-	An event store is the source of truth
-	When an event happens, it's thrown into the store and then brought into the nodes
-	A timeless graph can be initialized with a store
-	Be able to query through events and graph
-		e.g. Who has a decreasing number of friends with cats over the last month? 
-		e.g. What is the number of left foot socks without a right sock Joe has for each day over the last year? 
-	event store is persisted as a log [2]
-
-
-	Journal
-		Need to be able to partition entries by some type of identifier [5 Building a Scalable Log section]
-			Use a leader election style ownership of partitions
-			Leaders can be processes that are scaled when needed
-				This will be a similar approach to how the graph nodes will work
-				This means an aggregation process will need to exist
-			Look at having each leader process manage it's own independent order
-			Look at batching writes
-			disk_log in erlang seems to have the binary log and distributed problem solved
+Journal
+Need to be able to partition entries by some type of identifier [5 Building a Scalable Log section]
+Use a leader election style ownership of partitions
+Leaders can be processes that are scaled when needed
+This will be a similar approach to how the graph nodes will work
+This means an aggregation process will need to exist
+Look at having each leader process manage it's own independent order
+Look at batching writes
+disk_log in erlang seems to have the binary log and distributed problem solved
 				
 
-### Sources
+Sources
+---------
 1. http://dictionary.reference.com/browse/concatenation
 2. http://en.wikipedia.org/wiki/Transaction_log
 3. http://www.eecs.harvard.edu/~mdw/proj/seda/
@@ -75,5 +74,5 @@ Notes
 17. https://github.com/erlang/otp/blob/master/lib/kernel/test/disk_log_SUITE.erl
 18. https://github.com/croland/gen_leader_revival
 19. http://zeromq.org/bindings:erlang
-
+20. https://github.com/zeromq/erlzmq2
 
