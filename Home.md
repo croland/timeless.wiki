@@ -15,9 +15,12 @@ Infrastructure
 * Storing events in AVRO format
 * Using 0mq to communicate to timeless from external processes 
 
-Diagnostics
+#### Storage
+* Currently looking at disk_log in erlang to provide a write-only representation of events
 
-Continuous delivery
+#### Diagnostics
+
+#### Continuous delivery
 
 
 Event store
