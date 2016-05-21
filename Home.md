@@ -13,6 +13,7 @@ Infrastructure
 * ZeroMQ [19]
 * AVRO message format for events [21]
 * Storing events in AVRO format
+* Using 0mq to communicate to timeless from external processes 
 
 Diagnostics
 
