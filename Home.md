@@ -10,9 +10,9 @@ Direction
 Infrastructure
 ---------
 * Messaging
--- ZeroMQ [19]
--- AVRO message format for events [21]
--- Storing events in AVRO format
++ ZeroMQ [19]
++ AVRO message format for events [21]
++ Storing events in AVRO format
 
 Diagnostics
 
