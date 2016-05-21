@@ -77,4 +77,5 @@ Sources
 19. http://zeromq.org/bindings:erlang
 20. https://github.com/zeromq/erlzmq2
 21. https://avro.apache.org/docs/1.7.7/spec.html
-
+22. https://github.com/SIfoxDevTeam/eavro
+23. https://vimeo.com/14010860
