@@ -21,6 +21,8 @@ Infrastructure
 #### Diagnostics
 
 #### Continuous delivery
+* Currently thinking of using Chef as continuous delivery [24]
+* Using rebar3 for compiling and solution management [25]
 
 
 Event store
@@ -84,3 +86,5 @@ Sources
 21. https://avro.apache.org/docs/1.7.7/spec.html
 22. https://github.com/SIfoxDevTeam/eavro
 23. https://vimeo.com/14010860
+24. https://www.chef.io/
+25. http://www.rebar3.org/
