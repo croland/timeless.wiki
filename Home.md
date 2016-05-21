@@ -16,7 +16,7 @@ Infrastructure
 * Using 0mq to communicate to timeless from external processes 
 
 #### Storage
-* Currently looking at disk_log in erlang to provide a write-only representation of events
+* Currently looking at disk_log in erlang to provide a write-only representation of events [15]
 
 #### Diagnostics
 
