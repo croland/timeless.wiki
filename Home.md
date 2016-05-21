@@ -10,7 +10,10 @@ Direction
 Infrastructure
 ---------
 Messaging
+ZeroMQ [19]
+
 Diagnostics
+
 Continuous delivery
 
 
@@ -52,24 +55,25 @@ Notes
 			disk_log in erlang seems to have the binary log and distributed problem solved
 				
 
-Sources
-	[1] http://dictionary.reference.com/browse/concatenation
-	[2] http://en.wikipedia.org/wiki/Transaction_log
-	[3] http://www.eecs.harvard.edu/~mdw/proj/seda/
-	[4] http://sourceforge.net/projects/seda/
-	[5] http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
-	[6] http://en.wikipedia.org/wiki/Sequence_of_events_recorder
-	[7] http://en.wikipedia.org/wiki/Data_logger
-	[8] http://en.wikipedia.org/wiki/Paxos_(computer_science)
-	[9] http://www.datomic.com/
-	[10] http://science.howstuffworks.com/warp-speed2.htm
-	[11] https://www.youtube.com/watch?v=VYZQxMowBsw
-	[12] http://everythingforever.com/einstein.htm
-	[13] http://en.wikipedia.org/wiki/Atomic_broadcast
-	[14] http://kafka.apache.org/
-	[15] http://erlang.org/doc/man/disk_log.html
-	[16] http://timanovsky.wordpress.com/2009/02/04/correct-implementation-of-fast-server-logging-in-erlang/
-	[17] https://github.com/erlang/otp/blob/master/lib/kernel/test/disk_log_SUITE.erl
-	[18] https://github.com/croland/gen_leader_revival
+### Sources
+[1] http://dictionary.reference.com/browse/concatenation
+[2] http://en.wikipedia.org/wiki/Transaction_log
+[3] http://www.eecs.harvard.edu/~mdw/proj/seda/
+[4] http://sourceforge.net/projects/seda/
+[5] http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+[6] http://en.wikipedia.org/wiki/Sequence_of_events_recorder
+[7] http://en.wikipedia.org/wiki/Data_logger
+[8] http://en.wikipedia.org/wiki/Paxos_(computer_science)
+[9] http://www.datomic.com/
+[10] http://science.howstuffworks.com/warp-speed2.htm
+[11] https://www.youtube.com/watch?v=VYZQxMowBsw
+[12] http://everythingforever.com/einstein.htm
+[13] http://en.wikipedia.org/wiki/Atomic_broadcast
+[14] http://kafka.apache.org/
+[15] http://erlang.org/doc/man/disk_log.html
+[16] http://timanovsky.wordpress.com/2009/02/04/correct-implementation-of-fast-server-logging-in-erlang/
+[17] https://github.com/erlang/otp/blob/master/lib/kernel/test/disk_log_SUITE.erl
+[18] https://github.com/croland/gen_leader_revival
+[19] http://zeromq.org/bindings:erlang
 
 
