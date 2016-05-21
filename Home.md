@@ -56,7 +56,7 @@ Notes
 				
 
 ### Sources
-[1] http://dictionary.reference.com/browse/concatenation
+-- [1] http://dictionary.reference.com/browse/concatenation
 [2] http://en.wikipedia.org/wiki/Transaction_log
 [3] http://www.eecs.harvard.edu/~mdw/proj/seda/
 [4] http://sourceforge.net/projects/seda/
