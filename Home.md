@@ -9,8 +9,9 @@ Direction
 
 Infrastructure
 ---------
-Messaging
-ZeroMQ [19]
+* Messaging
+** ZeroMQ [19]
+** AVRO message format for events [21]
 
 Diagnostics
 
@@ -75,4 +76,5 @@ Sources
 18. https://github.com/croland/gen_leader_revival
 19. http://zeromq.org/bindings:erlang
 20. https://github.com/zeromq/erlzmq2
+21. https://avro.apache.org/docs/1.7.7/spec.html
 
