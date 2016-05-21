@@ -56,9 +56,9 @@ Notes
 				
 
 ### Sources
--- [1] http://dictionary.reference.com/browse/concatenation
-[2] http://en.wikipedia.org/wiki/Transaction_log
-[3] http://www.eecs.harvard.edu/~mdw/proj/seda/
+1. http://dictionary.reference.com/browse/concatenation
+2. http://en.wikipedia.org/wiki/Transaction_log
+3. http://www.eecs.harvard.edu/~mdw/proj/seda/
 [4] http://sourceforge.net/projects/seda/
 [5] http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 [6] http://en.wikipedia.org/wiki/Sequence_of_events_recorder
