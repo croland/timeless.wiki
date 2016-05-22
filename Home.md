@@ -9,6 +9,8 @@ Direction
 
 Infrastructure
 ---------
+Taking a microservice approach to infrastructure design
+
 #### Messaging
 * ZeroMQ [19]
 * AVRO message format for events [21]
