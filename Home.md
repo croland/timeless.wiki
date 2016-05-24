@@ -12,7 +12,7 @@ Infrastructure
 Taking a microservice approach to infrastructure design
 
 #### Messaging
-* ZeroMQ [19]
+* ZeroMQ [19] [26]
 * AVRO message format for events [21]
 * Storing events in AVRO format
 * Using 0mq to communicate to timeless from external processes 
@@ -90,3 +90,4 @@ Sources
 23. https://vimeo.com/14010860
 24. https://www.chef.io/
 25. http://www.rebar3.org/
+26. http://zeromq.github.io/erlzmq/
